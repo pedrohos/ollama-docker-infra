@@ -1,0 +1,5 @@
+FROM
+
+RUN ./llama-cli -hf unsloth/Qwen3.6-27B-GGUF:Q4_0
+
+ENTRYPOINT ./llama-server
